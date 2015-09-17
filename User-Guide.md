@@ -65,7 +65,10 @@ To launch the *Lineage Mapper* plugin:
 
     ![Launching Tracking Plugin](./imgs/Fiji_Open_Plugin.png)
 
-    ![NIST Cell Tracking Main Window](./imgs/Plugin_Main_Window.png)
+3. Lineage Mapper main window opens
+
+    ![Lineage Mapper Main Window](./imgs/Plugin_Main_Window.png)
+
 
 ### Loading an Image Sequence into Fiji
 
