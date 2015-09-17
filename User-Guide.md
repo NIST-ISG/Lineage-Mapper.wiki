@@ -46,7 +46,6 @@ Use the following steps to add the Lineage Mapper site to the list of your Fiji 
 
 5.  Select name column in new row and type: *Lineage Mapper*
 6.  Select URL column in new row and type:
-    **TODO**
 
     ![image](./imgs/Fiji_Update_Site_Added.png)
 
