@@ -82,7 +82,7 @@ Methods of loading an image sequence into Fiji:
 1.  Drag and Drop a folder containing images onto the Fiji Window.
 2.  Menu item: *File* >> *Import* >> *Image Sequence*
 
-    ![image](./imgs/Fiji_Open_Image_Sequence.png)
+![image](./imgs/Fiji_Open_Image_Sequence.png)
 
 
 ## Lineage Mapper GUI
