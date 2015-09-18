@@ -18,7 +18,7 @@
 <!-- /TOC -->
 
 ## Getting Started
-This section describes how to install the *Lineage Mapper* plugin. Section [Installing Fiji](#installing-fiji) describes how to get Fiji. Section [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation) describes how to add the plugin into Fiji. General help relating to Fiji and ImageJ can be found online.
+General help relating to Fiji and ImageJ can be found online.
 
 1.  ImageJ <http://rsbweb.nih.main.java.gov/ij/index.html>
 2.  Fiji <http://fiji.sc/Fiji>
