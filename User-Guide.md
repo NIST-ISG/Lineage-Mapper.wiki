@@ -33,8 +33,6 @@ See the wiki [Install-Guide](Install-Guide.html) for instructions.
 
 ### Launching LineageMapper
 
-This section assumes you have already installed the plugin using the steps described in section [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation).
-
 To launch the *Lineage Mapper* plugin:
 
 1.  Open Fiji
