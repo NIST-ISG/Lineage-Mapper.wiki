@@ -29,31 +29,9 @@ To download Fiji go to <http://fiji.sc/Downloads> and follow their installation 
 
 ### Lineage Mapper Plugin Installation
 
-Use the following steps to add the Lineage Mapper site to the list of your Fiji update sites in order to add the plugin into Fiji.
+See the wiki [Install-Guide](Install-Guide.html) for instructions.
 
-1.  Open Fiji
-2.  Menu item: *Help* >> *Update...* (If any updates are available, apply changes first and restart Fiji and redo steps 1 and 2)
-
-    ![image](./imgs/Fiji_Update.png)
-
-3.  Click: Manage update sites
-
-    ![image](./imgs/Fiji_Manage_Update_Sites.png)
-
-4.  Click: Add (This will create a new row)
-
-    ![image](./imgs/Fiji_Add_Update_Site.png)
-
-5.  Select name column in new row and type: *Lineage Mapper*
-6.  Select URL column in new row and type:
-
-    ![image](./imgs/Fiji_Update_Site_Added.png)
-
-7.  Press Enter and *Apply changes* to install
-
-8.  Relaunch Fiji to complete installation
-
-### Launching the Plugin
+### Launching LineageMapper
 
 This section assumes you have already installed the plugin using the steps described in section [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation).
 
@@ -61,7 +39,7 @@ To launch the *Lineage Mapper* plugin:
 
 1.  Open Fiji
 
-2.  Menu item: *Plugins* >> *Tracking* >> *Lineage Mapper*
+2.  Menu item: *Plugins* >> *Tracking* >> *LineageMapper*
 
     ![Launching Tracking Plugin](./imgs/Fiji_Open_Plugin.png)
 
@@ -74,9 +52,9 @@ To launch the *Lineage Mapper* plugin:
 
 The Cell Tracker expects a segmented image sequence (an Image Stack within ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-8.html>). Segmented images are images where the regions of interest are labeled from 1 to maximum number of objects per image. The object numbering does not need to reflect any organization of the objects. The labeled regions of interest in the segmented images all consist of pixels that have the value of the object label. For example, every pixel in the object labeled 5 has a pixel value of 5. Background pixels have the value 0. The image sequence can be loaded into Fiji in any number of ways. For a full listing see:
 
--ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-26.html> and 
+-ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-26.html> and
 
--Fiji <http://fiji.sc/Importing_Image_Files> documentation. 
+-Fiji <http://fiji.sc/Importing_Image_Files> documentation.
 
 Methods of loading an image sequence into Fiji:
 1.  Drag and Drop a folder containing images onto the Fiji Window.
