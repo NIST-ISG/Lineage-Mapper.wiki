@@ -18,7 +18,7 @@
 <!-- /TOC -->
 
 ## Getting Started
-General help relating to Fiji and ImageJ can be found online.
+General help relating to Fiji and ImageJ can be found online at:
 
 1.  ImageJ <http://rsbweb.nih.main.java.gov/ij/index.html>
 2.  Fiji <http://fiji.sc/Fiji>
