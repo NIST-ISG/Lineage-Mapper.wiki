@@ -1,6 +1,7 @@
 # Lineage Mapper User Guide
 
 ## Table of Contents
+
 <!-- TOC depth:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Lineage Mapper User Guide](#lineage-mapper-user-guide)
@@ -8,17 +9,17 @@
 	- [Getting Started](#getting-started)
 		- [Installing Fiji](#installing-fiji)
 		- [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation)
-		- [Launching the Plugin](#launching-the-plugin)
+		- [Launching LineageMapper](#launching-lineagemapper)
 		- [Loading an Image Sequence into Fiji](#loading-an-image-sequence-into-fiji)
+	- [Installation Validation Test](#installation-validation-test)
 	- [Lineage Mapper GUI](#lineage-mapper-gui)
 		- [Input Parameters](#input-parameters)
 		- [Output Parameters](#output-parameters)
 		- [Advanced Parameters](#advanced-parameters)
-
 <!-- /TOC -->
 
 ## Getting Started
-General help relating to Fiji and ImageJ can be found online at:
+This section describes how to install the *Lineage Mapper* plugin. Section [Installing Fiji](#installing-fiji) describes how to get Fiji. Section [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation) describes how to add the plugin into Fiji. General help relating to Fiji and ImageJ can be found online.
 
 1.  ImageJ <http://rsbweb.nih.main.java.gov/ij/index.html>
 2.  Fiji <http://fiji.sc/Fiji>
@@ -32,6 +33,8 @@ To download Fiji go to <http://fiji.sc/Downloads> and follow their installation 
 See the wiki [Install-Guide](Install-Guide.html) for instructions.
 
 ### Launching LineageMapper
+
+This section assumes you have already installed the plugin using the steps described in section [Lineage Mapper Plugin Installation](#lineage-mapper-plugin-installation).
 
 To launch the *Lineage Mapper* plugin:
 
@@ -48,17 +51,36 @@ To launch the *Lineage Mapper* plugin:
 
 ### Loading an Image Sequence into Fiji
 
-The LineageMapper expects a segmented image sequence (an Image Stack within ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-8.html>). Segmented images are images where the regions of interest are labeled from 1 to maximum number of objects per image. The object numbering does not need to reflect any organization of the objects. The labeled regions of interest in the segmented images all consist of pixels that have the value of the object label. For example, every pixel in the object labeled 5 has a pixel value of 5. Background pixels have the value 0. The image sequence can be loaded into Fiji in any number of ways. For a full listing see:
+The Cell Tracker expects a segmented image sequence (an Image Stack within ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-8.html>). Segmented images are images where the regions of interest are labeled from 1 to maximum number of objects per image. The object numbering does not need to reflect any organization of the objects. The labeled regions of interest in the segmented images all consist of pixels that have the value of the object label. For example, every pixel in the object labeled 5 has a pixel value of 5. Background pixels have the value 0. The image sequence can be loaded into Fiji in any number of ways. For a full listing see the documentation at:
 
 -ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-26.html> and
 
--Fiji <http://fiji.sc/Importing_Image_Files> documentation.
+-Fiji <http://fiji.sc/Importing_Image_Files>
 
 Methods of loading an image sequence into Fiji:
+
 1.  Drag and Drop a folder containing images onto the Fiji Window.
+
 2.  Menu item: *File* >> *Import* >> *Image Sequence*
 
 ![image](./imgs/Fiji_Open_Image_Sequence.png)
+
+
+## Installation Validation Test
+
+In this section, we will walk through setting up running LineageMapper on the small test dataset in order to validate that the plugin is installed correctly.
+
+1. Download test images: [LineageMapper_Test_Data.zip ~ 55 KB](testdata/LineageMapper_Test_Data.zip)
+2. Extract LineageMapper_Test_Data.zip into a directory
+3. [Launch LineageMapper plugin from Fiji](#launching-lineagemapper)
+4. Load the test sequence of segmented images into Fiji [Loading Image Sequence](#loading-an-image-sequence-into-fiji)
+4. Select **Load Params** and open '\[extractionPath\]/LineageMapper_Test_Data/tracking_parameters.txt'
+5. To avoid using **Load Params**
+  1. Under **Image Sequence to Track** select the name of your sequence
+  2. Select the **Advanced** tab
+	3. Scroll to the bottom and press **Load Default Parameters**
+6. Select **Output** tab and de-select **Save Outputs to Disk**
+7. Click **Track** to launch
 
 
 ## Lineage Mapper GUI
