@@ -18,7 +18,7 @@ Or
 2. Help >> Update Fiji
 3. Manage update sites
 4. Click "Add"
-5. Enter Name: "MIST" and URL: http://sites.imagej.net/NIST-ISG-LineageMapper/
+5. Enter Name: "LineageMapper" and URL: http://sites.imagej.net/NIST-ISG-LineageMapper/
 6. Close and Apply Changes
 7. Plugin is installed in Plugin >> Tracking >> LineageMapper
 
