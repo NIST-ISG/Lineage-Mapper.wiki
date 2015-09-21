@@ -18,7 +18,7 @@ Or
 2. Help >> Update Fiji
 3. Manage update sites
 4. Click "Add"
-5. Enter Name: "LineageMapper" 
+5. Enter Name: "LineageMapper"
 6. Enter URL: http://sites.imagej.net/NIST-ISG-LineageMapper/
 7. Close and Apply Changes
 8. Plugin is installed in Plugin >> Tracking >> LineageMapper
@@ -26,6 +26,7 @@ Or
 ### Manual Installation
 
 1. Download the latest version of the LineageMapper plugin from [LineageMapper Plugin Download](https://isg.nist.gov/deepzoomweb/resources/csmet/pages/cell_tracking/cell_tracking.html)
-2. Extract the contents of the zip file into your Fiji.app folder
+2. Extract the contents of the zip file
+3. Copy Lineage_Mapper.jar into the Fiji.app plugins folder
 3. Restart Fiji
 4. Plugin is installed in Plugins >> Tracking >> LineageMapper
